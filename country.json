@@ -1,0 +1,515 @@
+{
+  "name": "Nicaragua",
+  "slug": "nicaragua",
+  "iso2": "NI",
+  "accent": "#0067C6",
+  "capital": "Managua",
+  "officialName": "Republic of Nicaragua",
+  "tagline": "Managua desks for the co-presidency and the ministerial system",
+  "population": "About 7 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names the co-presidency of Ortega and Murillo as the present executive",
+    "Uses MINSA, MINED, Hacienda, Gobernación and MIFIC by their real names",
+    "Routes by department and municipality, including the Costa Caribe Norte"
+  ],
+  "priorityServices": [
+    "minsa",
+    "mined",
+    "hacienda",
+    "gobernacion",
+    "mti",
+    "mag"
+  ],
+  "nationalFocus": "Municipal counters in the departments and the Caribbean coast, tied to the Managua ministries.",
+  "geo": {
+    "levels": [
+      "Department",
+      "Municipality",
+      "Neighbourhood"
+    ],
+    "regions": [
+      {
+        "name": "Managua",
+        "districts": [
+          {
+            "name": "Managua",
+            "areas": [
+              "Bolonia",
+              "Altamira"
+            ]
+          },
+          {
+            "name": "Ciudad Sandino",
+            "areas": [
+              "Zona 1",
+              "Zona 5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "León",
+        "districts": [
+          {
+            "name": "León",
+            "areas": [
+              "Sutiava",
+              "Laborío"
+            ]
+          },
+          {
+            "name": "Chinandega",
+            "areas": [
+              "Chinandega",
+              "El Viejo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Granada",
+        "districts": [
+          {
+            "name": "Granada",
+            "areas": [
+              "Centro",
+              "Xalteva"
+            ]
+          },
+          {
+            "name": "Masaya",
+            "areas": [
+              "Monimbó",
+              "Masaya centro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Costa Caribe Norte",
+        "districts": [
+          {
+            "name": "Puerto Cabezas",
+            "areas": [
+              "Bilwi",
+              "Lamlaya"
+            ]
+          },
+          {
+            "name": "Waspam",
+            "areas": [
+              "Waspam",
+              "Ulwas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic in which the Constitution now provides for co-presidents who lead the executive and appoint the ministers of state.",
+  "executive": "Co-presidents Daniel Ortega and Rosario Murillo lead the executive from Managua. Ministers of state run the sector portfolios under that co-presidency. Checked 2 December 2026.",
+  "repoDescription": "Nicaragua citizen desk for the co-presidency in Managua and ministries including the Ministerio de Salud, the Ministerio de Educación, and Hacienda y Crédito Público.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Nicaragua",
+    "https://www.minsa.gob.ni/"
+  ],
+  "ministries": [
+    {
+      "slug": "minsa",
+      "name": "Ministerio de Salud",
+      "icon": "Stethoscope",
+      "description": "MINSA runs the SILAIS local health systems, health centres and hospitals, and the vaccination record used by those units.",
+      "services": [
+        {
+          "name": "Health-centre family file",
+          "description": "Open a family file at the health centre for your municipality."
+        },
+        {
+          "name": "Vaccination-card replacement",
+          "description": "Ask the health centre for a replacement of the vaccination card."
+        },
+        {
+          "name": "Hospital referral inside the SILAIS",
+          "description": "Ask for a referral from the health centre to the departmental hospital."
+        }
+      ],
+      "commonIssues": [
+        "File still registered in another SILAIS",
+        "Doses given in another municipality are missing",
+        "Referral has no health-centre seal"
+      ],
+      "documentTips": [
+        "Bring the cédula and the children's birth certificates.",
+        "Tell the centre the municipality and the approximate dates."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a MINSA family file",
+          "steps": [
+            {
+              "title": "Name the SILAIS",
+              "body": "Managua and León do not share one family file."
+            },
+            {
+              "title": "Bring the cédula",
+              "body": "A verbal list of doses is not written onto a new card without identity."
+            },
+            {
+              "title": "Keep the sealed slip",
+              "body": "Do not travel to the hospital on an unsigned note."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "mined",
+      "name": "Ministerio de Educación",
+      "icon": "GraduationCap",
+      "description": "MINED runs public basic and secondary schools, teacher assignments and the school records municipalities rely on.",
+      "services": [
+        {
+          "name": "Public-school seat request",
+          "description": "Ask the municipal education office for a seat in a public school."
+        },
+        {
+          "name": "School-record transcript",
+          "description": "Request the notes record a graduate needs for work or further study."
+        },
+        {
+          "name": "Teacher-posting confirmation",
+          "description": "Confirm a teacher's posting letter before a school accepts the transfer."
+        }
+      ],
+      "commonIssues": [
+        "School says the barrio is outside its map",
+        "Record uses a different surname order",
+        "Letter names a school that has closed"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's cédula are required.",
+        "Quote the school name, the year, and the student code if one was issued."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a public-school seat",
+          "steps": [
+            {
+              "title": "Start at the municipal office",
+              "body": "A school cannot invent a seat the municipal office has not confirmed."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "MINED will not rewrite a surname on the notes without the civil record."
+            },
+            {
+              "title": "Ask the municipal delegate",
+              "body": "A photocopy without the delegate's seal is not a posting."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "hacienda",
+      "name": "Ministerio de Hacienda y Crédito Público",
+      "icon": "Banknote",
+      "description": "Hacienda assesses and collects the state's tax revenue and issues the clearances suppliers need for public contracts.",
+      "services": [
+        {
+          "name": "Tax-registration update",
+          "description": "Update a taxpayer registration when a shop changes municipality."
+        },
+        {
+          "name": "Contract clearance",
+          "description": "Request the tax clearance a public body asks for before it pays a supplier."
+        },
+        {
+          "name": "Payment-plan request",
+          "description": "Ask whether an assessed debt can be paid in instalments."
+        }
+      ],
+      "commonIssues": [
+        "Registration still shows the old barrio",
+        "Clearance older than the body's window",
+        "Request sent without the assessment notice"
+      ],
+      "documentTips": [
+        "Bring the cédula and the municipal licence.",
+        "Quote the taxpayer number and the contracting body."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a taxpayer registration",
+          "steps": [
+            {
+              "title": "Change the municipality first",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Use the taxpayer number",
+              "body": "Hacienda will not search by a shop signboard name."
+            },
+            {
+              "title": "Attach the notice",
+              "body": "A payment plan is not opened from a verbal balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gobernacion",
+      "name": "Ministerio de Gobernación",
+      "icon": "Shield",
+      "description": "Gobernación handles internal government, the police framework, migration files and cédula questions that are not the civil registry's alone.",
+      "services": [
+        {
+          "name": "Cédula status",
+          "description": "Ask how a cédula application is moving for a named municipality."
+        },
+        {
+          "name": "Migration-file enquiry",
+          "description": "Ask about a migration file for a foreign resident."
+        },
+        {
+          "name": "Police-record extract",
+          "description": "Request the extract a lost-document or employment file needs from the police."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the birth certificate",
+        "File number not recognised at the border post",
+        "Extract missing the station and the date"
+      ],
+      "documentTips": [
+        "The birth certificate must be readable and match the parents' names.",
+        "Quote the file number and the passport number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a cédula application",
+          "steps": [
+            {
+              "title": "Start from the birth record",
+              "body": "Gobernación will not invent identity data."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable at a border post."
+            },
+            {
+              "title": "Keep the station name",
+              "body": "Other ministries ask for that station, not only the department."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mti",
+      "name": "Ministerio de Transporte e Infraestructura",
+      "icon": "Bus",
+      "description": "MTI covers public roads, transport-operator licences, and the building of public infrastructure in the departments.",
+      "services": [
+        {
+          "name": "Transport-operator licence",
+          "description": "Apply for a licence to run a bus or freight service on a named route."
+        },
+        {
+          "name": "Road-project status",
+          "description": "Ask which MTI project covers a departmental road."
+        },
+        {
+          "name": "Vehicle-inspection booking",
+          "description": "Book the inspection MTI requires for a commercial vehicle."
+        }
+      ],
+      "commonIssues": [
+        "Route still licensed to a retired owner",
+        "Local name of the road does not match the project",
+        "Station booked in the wrong department"
+      ],
+      "documentTips": [
+        "The application needs the operator's cédula and the vehicle list.",
+        "Give the two towns the road joins."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a transport-operator licence",
+          "steps": [
+            {
+              "title": "Name the municipalities",
+              "body": "A licence that only says the department is sent back."
+            },
+            {
+              "title": "Give both towns",
+              "body": "A barrio nickname is not the project name."
+            },
+            {
+              "title": "Use the official station",
+              "body": "A private workshop stamp is not the inspection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mag",
+      "name": "Ministerio Agropecuario",
+      "icon": "Wheat",
+      "description": "The agriculture ministry registers producers, livestock movement and farm support in the departments.",
+      "services": [
+        {
+          "name": "Producer registration",
+          "description": "Register a farm so it appears on the municipal producer list."
+        },
+        {
+          "name": "Livestock-movement paper",
+          "description": "Obtain the paper required to move cattle between municipalities."
+        },
+        {
+          "name": "Seed-support list",
+          "description": "Ask whether a registered producer is on the current seed-support list."
+        }
+      ],
+      "commonIssues": [
+        "Plot described only as 'near the highway'",
+        "Paper refused during a disease notice",
+        "Name missing because the registration was in another municipality"
+      ],
+      "documentTips": [
+        "Name the municipality and the comarca.",
+        "Bring the last vaccination note from the municipal post."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a farm producer",
+          "steps": [
+            {
+              "title": "Name the comarca",
+              "body": "The municipal agriculture post files by comarca."
+            },
+            {
+              "title": "Carry the vaccination note",
+              "body": "A movement paper is not issued without it."
+            },
+            {
+              "title": "Quote the producer number",
+              "body": "A new list is not opened under a nickname."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mific",
+      "name": "Ministerio de Fomento, Industria y Comercio",
+      "icon": "Briefcase",
+      "description": "MIFIC handles business licensing, industry registration and consumer-trade questions.",
+      "services": [
+        {
+          "name": "Business-licence application",
+          "description": "Apply for the commercial licence a shop needs before the municipality will rate it."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "File a complaint about a good bought from a registered trader."
+        },
+        {
+          "name": "Industry-registration update",
+          "description": "Update an industrial registration when a workshop moves municipality."
+        }
+      ],
+      "commonIssues": [
+        "Licence name differs from the cédula",
+        "Complaint has no receipt",
+        "Old municipality still on the certificate"
+      ],
+      "documentTips": [
+        "The owner's cédula and the shop address must match.",
+        "Keep the receipt and the trader's licence number if it is printed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a commercial licence",
+          "steps": [
+            {
+              "title": "Match the cédula",
+              "body": "A trading name is not enough on its own."
+            },
+            {
+              "title": "Attach the receipt",
+              "body": "MIFIC cannot trace a cash purchase with no receipt and no shop name."
+            },
+            {
+              "title": "File the move",
+              "body": "Invoices should then use the new address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "familia",
+      "name": "Ministerio de la Familia, Adolescencia y Niñez",
+      "icon": "HandHeart",
+      "description": "The family ministry handles community programmes for children, adolescents and households, separate from MINSA's clinical files.",
+      "services": [
+        {
+          "name": "Child-care enquiry",
+          "description": "Open an enquiry when a child's care arrangement needs a ministry social worker."
+        },
+        {
+          "name": "Community-programme registration",
+          "description": "Register a household for a community programme the ministry is running in the municipality."
+        },
+        {
+          "name": "Adolescent-services referral",
+          "description": "Ask for a referral to an adolescent programme in the department."
+        }
+      ],
+      "commonIssues": [
+        "File opened under the wrong parent",
+        "Programme full for the barrio",
+        "Referral sent to a municipality that has no programme"
+      ],
+      "documentTips": [
+        "Bring the birth certificate and the caregiver's cédula.",
+        "The registration needs every child's birth certificate."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a child-care enquiry",
+          "steps": [
+            {
+              "title": "Name the caregiver",
+              "body": "The municipal post visits the address on the cédula or the stated home."
+            },
+            {
+              "title": "List the children",
+              "body": "A programme seat is not held by a verbal promise."
+            },
+            {
+              "title": "Use the named municipality",
+              "body": "Do not travel on a rumour of a programme."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
